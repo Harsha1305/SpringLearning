@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="alien" class="com.springframework.Entity.Alien" autowire="byType">
+    	<!-- Constructor level argument passing  -->
+    	<constructor-arg value="12"></constructor-arg>
+    	
+    	
+    	<!-- Direct assigning to the variable using property -->
+    	<!-- <property name="age" value="10"></property> -->
+   
+   		<!-- while initializing the object spring will look into the property and as well as the bean created
+   		in the name of that object
+   		<property name="laptop" ref="laptop"></property> -->
+    </bean>
+    
+    <!-- <bean id="computer" class="com.springframework.Entity.Laptop">
+    	This has been used for autowire using byName
+    	This will call the Object using byName that is computer variable in Alien class/bean 
+    
+    </bean> -->
+    
+    <bean id="laptop" class="com.springframework.Entity.Laptop">
+    	
+    
+    </bean>
+    
+    <bean id="desktop" class="com.springframework.Entity.Desktop">
+    	
+    
+    </bean>
+
+</beans>
